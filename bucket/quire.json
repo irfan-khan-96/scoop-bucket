@@ -1,13 +1,13 @@
 {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "description": "Cargo-like build tool and package manager for LaTeX",
     "homepage": "https://irfan-khan-96.github.io/quire/",
     "license": "MIT|Apache-2.0",
     "notes": "quire drives an existing TeX installation (TeX Live or MiKTeX). Run `quire doctor` to check your setup.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/irfan-khan-96/quire/releases/download/v0.1.5/quire-x86_64-pc-windows-msvc.zip",
-            "hash": "08517aea25af94a094d4c9eb53e7fb56e09712d4f7ff5890cbdac87a2a65f765",
+            "url": "https://github.com/irfan-khan-96/quire/releases/download/v0.1.6/quire-x86_64-pc-windows-msvc.zip",
+            "hash": "e5c66c9bdcefffff2c35dfd831c5c56a61ebc95e4e35e7b34ea8144fbd2fe6a4",
             "extract_dir": "quire-x86_64-pc-windows-msvc"
         }
     },
